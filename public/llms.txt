@@ -1,0 +1,10 @@
+# Wispstat
+
+> Open-source (MIT), cookie-free web analytics that you self-host on your own Cloudflare Workers account.
+
+## Pages
+- [Home](https://wispstat.heyeddi.com/): what Wispstat is and how to install it
+- [Docs](https://wispstat.heyeddi.com/docs): install, default events, attribution, custom events, MCP, client sharing, security and data budget
+
+## Source
+- [GitHub repository](https://github.com/HeyEddi-com/heyeddi-wispstat): code and README
